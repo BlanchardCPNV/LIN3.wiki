@@ -1,1 +1,1 @@
-## Module LIN3 - Groupe Blanchard / Journet
+## Module LIN3 (Blanchard/Journet) - Accueil 
