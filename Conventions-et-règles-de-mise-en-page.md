@@ -1,1 +1,1 @@
-## Module LIN3 - Conventions et règles de mise en page
+## Module LIN3 (Blanchard/Journet) - Conventions et règles de mise en page
