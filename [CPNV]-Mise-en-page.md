@@ -17,9 +17,11 @@ Les énumérations se font de la manière suivante :
 1. Un numéro incrémenté à chaque nouvel élément
 2. Le texte ou l'élément composant l'énumération
 > Exemple : 1. Ceci est un exemple d'énumération
+* test
+
 
 ### Listes à puces
 Les listes à puces se font de la manière suivante : 
 1. Une puce à chaque nouvel élément
 2. Le texte ou l'élément composant la puce
-> Exemple : *  Ceci est un exemple de puce
+> Exemple : * Ceci est un exemple de puce
