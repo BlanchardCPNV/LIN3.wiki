@@ -6,7 +6,7 @@
 * Créer un serveur SSH sur la machine à contrôler
 
 ### Configuration du client SSH
-1. Dans l’onglet Host Name (or IP adresse) tapez l’adresse IP du serveur SSH (IP WAN du site distant)
+1. Dans l’onglet Host Name tapez l’adresse IP du serveur SSH (IP WAN du site distant)
 2. En dessous de Saved Session donnez un nom à votre paramétrage
 3. Dans la colonne de gauche cliquez sur SSH, et cochez la case « Enable Compression »
 4. Dans « preferred SSH protocole version » vérifiez que 2 soit coché
