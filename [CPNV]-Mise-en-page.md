@@ -4,7 +4,7 @@
 Tous les titres des pages sont composés de la manière suivante :
 1. Une entête entre crochet définissant la catégories à laquelle la page fait référence
 2. Le titre de la page
-> Exemple : [JAVA] 
+> Exemple : [JAVA] Création d'un objet 
 
 ### Prérequis
 * Un Client SSH (Putty dans cet exemple)
