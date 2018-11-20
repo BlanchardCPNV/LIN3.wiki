@@ -23,9 +23,3 @@ Les listes à puces se font de la manière suivante :
 1. Une puce à chaque nouvel élément
 2. Le texte ou l'élément composant la puce
 > Exemple : * Ceci est un exemple de puce
-
-### Logo du CPNV
-Les listes à puces se font de la manière suivante : 
-1. Une puce à chaque nouvel élément
-2. Le texte ou l'élément composant la puce
-> Exemple : * Ceci est un exemple de puce
