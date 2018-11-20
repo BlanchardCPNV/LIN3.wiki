@@ -1,1 +1,0 @@
-## Module LIN3 (Blanchard/Journet) - Accueil
