@@ -1,15 +1,13 @@
 ## Module LIN3 (Blanchard/Journet) - Mise en page
 
 ### Titre des pages
-Tous les titres des pages sont composés de la manière suivante :
+Tous les titres des pages sont composées de la manière suivante :
 1. Une entête entre crochet définissant la catégories à laquelle la page fait référence
 2. Le titre de la page
 > Exemple : [JAVA] Création d'un objet 
 
-### Prérequis
-* Un Client SSH (Putty dans cet exemple)
-* Un Parefeu ayant un serveur SSH
-* Créer un serveur SSH sur la machine à contrôler
+### Composition des pages
+Toutes les pages sont composées
 
 ### Configuration du client SSH
 1. Dans l’onglet Host Name tapez l’adresse IP du serveur SSH (IP WAN du site distant)
